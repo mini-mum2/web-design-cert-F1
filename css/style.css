@@ -1,0 +1,192 @@
+@charset "utf-8";
+
+* {padding: 0; margin: 0; box-sizing: border-box;}
+a {text-decoration: inherit; color: inherit;}
+img {max-width: 100%;}
+ul {list-style: none;}
+html {background: #fff; color: #333;}
+
+/* style */
+#wrap {}
+#wrap header {
+    width: 1340px; height: 100px;
+    margin: 0 auto;
+    background: #1e2b9f;
+    display: flex; justify-content: space-between;
+    color: #fff;
+    position:relative; z-index: 500;
+}
+#wrap header > h1 {
+    display: flex; align-items: center;
+}
+#wrap header > h1 a {}
+#wrap header > .gnb {
+    display: flex;
+    margin-top: 50px; right: 25px;
+}
+#wrap header > .gnb > li {}
+#wrap header > .gnb > li:hover .lnb {
+    height: 140px;
+}
+#wrap header > .gnb > li > a {
+    width: 180px; height: 50px;
+    display: flex; justify-content: center; align-items: center;
+}
+#wrap header > .gnb li:hover > a {
+    background: #000;
+}
+#wrap header > .gnb > li .lnb {
+    height: 0; overflow: hidden;
+    background: orange;
+    transition: all 0.6s ease 0s;
+}
+#wrap header > .gnb > li .lnb li {}
+#wrap header > .gnb > li .lnb li a {
+    width: 180px; height: 30px;
+    display: flex; justify-content: center; align-items: center;
+}
+
+/* slide */
+.slide_wrap {
+    width: 100%; height: 350px;
+}
+.slide_wrap .slide_wrapper {
+    width: 100%; height: 100%;
+    position: relative;
+}
+.slide_wrap .slide_wrapper .slide.active {
+    opacity: 1;
+}
+.slide_wrap .slide_wrapper .slide {
+    position: absolute; left: 0; top: 0;
+    width: 100%; height: 100%;
+    opacity: 0; transition: all 0.6s ease 0s;
+}
+.slide_wrap .slide_wrapper .slide img {
+    width: 100%; height: 100%; object-fit: cover;
+}
+/* direct */
+.slide_box {
+    position: relative;
+}
+.direct {
+    display: flex; justify-content: center; gap: 100px;
+    align-items: center;
+    width: 1340px; height: 100px;
+    position: absolute; left: 50%; bottom: 0;
+    background: #fff; transform: translateX(-50%);
+}
+.direct > li {}
+.direct > li a {
+    display: flex; align-items: center;
+}
+.direct > li a img {}
+.direct > li a span {}
+
+/* banner */
+.banner {
+    display: flex; width: 1340px; height: 150px;
+    margin: 0 auto; padding: 20px;
+    background: #eee;
+    justify-content: space-between;
+    align-items: center; gap: 20px;
+}
+.banner > img {
+    width: 100px; height: 100px;
+}
+.banner > .txt {}
+.banner > .txt h2 {}
+.banner > .txt p {}
+.banner > a {}
+.banner > a img {
+    width: 50px; height: 50px;
+}
+
+/* contents */
+.contents {
+    width: 1340px; margin: 0 auto;
+    padding: 20px;
+}
+.tab_menu {
+    width: 700px; height: 100%;
+}
+.contents .tabs {
+    display: flex; margin-bottom: 20px;
+}
+.contents .tabs a {
+    padding: 10px 20px;
+    background: #fff; border: 1px solid #000;
+}
+.contents .tabs a.active {
+    background: #000; color: #fff;
+}
+.contents .tab_contents {}
+.contents .tab_contents .notice {
+    display: none;
+}
+.contents .tab_contents .notice.active {
+    display: block;
+}
+.contents .tab_contents .notice li {
+    display: flex; justify-content: space-between;
+    line-height: 2;
+}
+.contents .tab_contents .notice li a {}
+.contents .tab_contents .notice li span {}
+.contents .tab_contents .gallery {
+    display: none; gap: 20px; text-align: center;
+}
+.contents .tab_contents .gallery.active {
+    display: flex;
+}
+.contents .tab_contents .gallery li {}
+.contents .tab_contents .gallery li a {}
+.contents .tab_contents .gallery li a img {}
+.contents .tab_contents .gallery li a p {}
+
+/* footer */
+footer {
+    background: #000; color: #fff; margin: 0 auto;
+    display: flex; width: 1340px; height: 120px;
+    align-items: center; gap: 20px;
+}
+footer > h1 {}
+footer > h1 a {}
+footer > h1 a img {}
+footer > .f_box {}
+footer > .f_box > ul {
+    display: flex; gap: 20px;
+    text-decoration: underline;
+}
+footer > .f_box > ul li {}
+footer > .f_box > ul li a {}
+footer > .f_box > .copy {}
+
+
+/* popup */
+.popup {
+    position: fixed; left: 50%; top: 50%;
+    transform: translate(-50%,-50%);
+    background: #fff; border: 1px solid #000;
+    padding: 20px; z-index: 2;
+    width: 500px; height: 250px;
+    display: none; 
+}
+.popup.active {
+    display: block;
+}
+.popup > h2 {}
+.popup > p {}
+.popup > #close {
+    position: absolute; right: 25px; bottom: 25px;
+    padding: 10px 20px; cursor: pointer;
+}
+.modal {
+    background: #000; opacity: 0.8;
+    position: fixed; left: 0; top: 0;
+    width: 100%; height: 100%; z-index: 1;
+    display: none;
+}
+.modal.active {
+    display: block;
+}
